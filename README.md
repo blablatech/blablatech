@@ -2,31 +2,45 @@
 
 **Open-source tools for print, design and developer workflows.**
 
-This portfolio focuses on practical browser-based utilities that make everyday creative and technical work easier. The projects are early-stage, with a focus on useful calculations, privacy-conscious workflows, and accessible interfaces.
+This portfolio focuses on practical, browser-based utilities, clear documentation and tested calculations. These are early-stage projects built around real design and developer tasks.
 
 ## Featured project
 
-### Print & Design Toolkit
+### [Print & Design Toolkit](https://github.com/blablatech/print-design-toolkit)
 
-A free toolkit for graphic designers and print-production teams, including print resolution and bleed calculations, sheet layout guides, colour conversions, AED print estimates, scaled-artwork calculations, and vector QR codes with optional embedded centre photos or logos.
+A free toolkit for print-production teams and graphic designers: print resolution, bleed, sheet layout, colour conversion, AED print estimates, scaled-artwork calculations and SVG QR codes.
 
-**[Try the live toolkit](https://blablatech.github.io/print-design-toolkit/)** · [View source](https://github.com/blablatech/print-design-toolkit)
+[Project source and instructions](https://github.com/blablatech/print-design-toolkit) · [Web demo](https://blablatech.github.io/print-design-toolkit/)
 
-## Open-source projects
+## Print, design and accessibility
 
 | Project | Purpose |
 | --- | --- |
-| [Print & Design Toolkit](https://github.com/blablatech/print-design-toolkit) | Print calculations, layout and SVG tools |
-| [Artwork Preflight Checker](https://github.com/blablatech/artwork-preflight-checker) | Raster image resolution, bleed and aspect checks |
-| [Signage Letter Planner](https://github.com/blablatech/signage-letter-planner) | Letter measurements, spacing and editable SVG guides |
-| [Accessible Contrast Lab](https://github.com/blablatech/accessible-contrast-lab) | Colour contrast checks and accessible colour suggestions |
-| [Local Text Redaction Lab](https://github.com/blablatech/local-text-redaction-lab) | Preview masking of common text identifiers locally |
-| [Agent Trace Review](https://github.com/blablatech/agent-trace-review) | Review structured AI-agent traces, errors and latency |
-| [AI Usage Budget Planner](https://github.com/blablatech/ai-usage-budget-planner) | Compare AI token-cost and budget scenarios |
+| [Artwork Preflight Checker](https://github.com/blablatech/artwork-preflight-checker) | Check raster artwork resolution, bleed and aspect ratio |
+| [Signage Letter Planner](https://github.com/blablatech/signage-letter-planner) | Plan letter dimensions and spacing; export editable SVG guides |
+| [Accessible Contrast Lab](https://github.com/blablatech/accessible-contrast-lab) | Check colour contrast and explore accessible colour suggestions |
+
+## Developer tools
+
+| Project | Purpose |
+| --- | --- |
+| [Agent Trace Review](https://github.com/blablatech/agent-trace-review) | Review structured agent traces, reported token totals, errors and step durations |
+| [AI Usage Budget Planner](https://github.com/blablatech/ai-usage-budget-planner) | Compare estimated token costs and budget scenarios |
+| [Local Text Redaction Lab](https://github.com/blablatech/local-text-redaction-lab) | Preview local pattern-based text masking; not a guarantee of anonymization |
+
+## Upstream contributions
+
+Selected submitted patches and regression tests in other open-source projects:
+
+- [OpenDesign #9991](https://github.com/nexu-io/open-design/pull/9991)
+- [pdfme #1742](https://github.com/pdfme/pdfme/pull/1742)
+- [pdfme #1743](https://github.com/pdfme/pdfme/pull/1743) — SVG polyline rendering
+- [pdfme #1744](https://github.com/pdfme/pdfme/pull/1744) — PDF numeric operator serialization
+
+These are links to submitted proposals, not claims of merged contributions. Follow the pull requests for their current review and merge status.
 
 ## Collaboration
 
-Feedback, bug reports, documentation improvements and tested fixes are welcome. Please open an issue in the relevant repository with steps to reproduce a problem or a clear description of your suggestion.
+Bug reports, reproducible examples, documentation improvements and tested fixes are welcome. The projects are MIT-licensed and include local test instructions and automated test workflows. See each repository for its current scope and limitations.
 
-My priorities are real-world usability, clear documentation, reliable calculations and open collaboration. The projects are MIT-licensed; consult each repository for its current scope, limitations and tests.
-
+Use synthetic data for examples involving private text or traces.
