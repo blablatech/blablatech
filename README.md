@@ -1,4 +1,4 @@
-# BallaBalla Labs
+# blablatech
 
 **Open-source tools for print, design and developer workflows.**
 
