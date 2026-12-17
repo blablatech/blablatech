@@ -8,7 +8,7 @@ This portfolio focuses on practical, browser-based utilities, clear documentatio
 
 ### [Print & Design Toolkit](https://github.com/blablatech/print-design-toolkit)
 
-A free toolkit for print-production teams and graphic designers: print resolution, bleed, sheet layout, colour conversion, AED print estimates, scaled-artwork calculations and SVG QR codes.
+A free toolkit for print-production teams and graphic designers: print resolution, bleed, sheet layout, colour conversion, scaled-artwork calculations and multi-format QR codes.
 
 [Project source and instructions](https://github.com/blablatech/print-design-toolkit) · [Web demo](https://blablatech.github.io/print-design-toolkit/)
 
